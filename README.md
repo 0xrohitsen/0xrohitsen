@@ -15,9 +15,7 @@
     <a href="https://github.com/0xrohitsen?tab=repositories">
       <img src="https://img.shields.io/github/followers/0xrohitsen?label=Followers&style=for-the-badge&color=00D2FF&logo=github&logoColor=white" alt="Followers" />
     </a>
-    <a href="https://github.com/0xrohitsen">
-      <img src="https://img.shields.io/badge/Focus-Android%20%7C%20Web3%20%7C%20Privacy-6366F1?style=for-the-badge" alt="Focus" />
-    </a>
+    <img src="https://komarev.com/ghpvc/?username=0xrohitsen&color=6366F1&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
     <img src="https://img.shields.io/badge/Open%20Source-Passionate-10B981?style=for-the-badge" alt="Open Source" />
   </p>
 
@@ -124,15 +122,14 @@ val rohit = Developer(
 ## 📈 GitHub Analytics & Activity
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=0xrohitsen&theme=tokyonight" width="48%" alt="GitHub Profile Details" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=0xrohitsen&theme=tokyonight" width="48%" alt="Repositories per Language" />
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=0xrohitsen&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="175" alt="GitHub Stats" />
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=0xrohitsen&layout=compact&theme=tokyonight&hide_border=true" height="175" alt="Top Languages" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com/?user=0xrohitsen&theme=tokyonight&hide_border=true" width="48%" alt="GitHub Streak" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=0xrohitsen&theme=tokyonight" width="48%" alt="Most Committed Language" />
+  <img src="https://streak-stats.demolab.com/?user=0xrohitsen&theme=tokyonight&hide_border=true" height="175" alt="GitHub Streak" />
 </div>
 
 <br/>
