@@ -121,15 +121,24 @@ val rohit = Developer(
 
 ---
 
-## 📈 GitHub Analytics
+## 📈 GitHub Analytics & Activity
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=0xrohitsen&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="175" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=0xrohitsen&layout=compact&theme=tokyonight&hide_border=true" height="175" alt="Top Languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=0xrohitsen&theme=tokyonight" width="48%" alt="GitHub Profile Details" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=0xrohitsen&theme=tokyonight" width="48%" alt="Repositories per Language" />
 </div>
 
+<br/>
+
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=0xrohitsen&theme=tokyonight&hide_border=true" height="175" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=0xrohitsen&theme=tokyonight&hide_border=true" width="48%" alt="GitHub Streak" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=0xrohitsen&theme=tokyonight" width="48%" alt="Most Committed Language" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=0xrohitsen&theme=tokyo-night&hide_border=true" width="97%" alt="Activity Graph" />
 </div>
 
 ---
